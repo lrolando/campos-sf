@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T00:14",
+ "actualizado": "2026-12-12T23:01",
  "fuentes": [
   {
    "fuente": "Mercado Libre",
@@ -207,8 +207,8 @@
   {
    "fuente": "Bernini Inmobiliaria",
    "tipo": "todos",
-   "leidos": 3,
-   "en_zona": 3,
+   "leidos": 0,
+   "en_zona": 0,
    "errores": 0
   },
   {
