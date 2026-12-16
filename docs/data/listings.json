@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-16T01:51",
+ "actualizado": "2026-12-16T17:03",
  "fuentes": [
   {
    "fuente": "Mercado Libre",
    "tipo": "campo",
-   "leidos": 0,
-   "en_zona": 0,
+   "leidos": 35,
+   "en_zona": 35,
    "errores": 0
   },
   {
@@ -53,8 +53,8 @@
   {
    "fuente": "B+B Inmobiliaria",
    "tipo": "todos",
-   "leidos": 185,
-   "en_zona": 159,
+   "leidos": 186,
+   "en_zona": 160,
    "errores": 0
   },
   {
@@ -74,16 +74,16 @@
   {
    "fuente": "Meyer Inmobiliaria",
    "tipo": "campo",
-   "leidos": 1,
-   "en_zona": 1,
-   "errores": 0
+   "leidos": 0,
+   "en_zona": 0,
+   "errores": 1
   },
   {
    "fuente": "Meyer Inmobiliaria",
    "tipo": "casa",
-   "leidos": 25,
-   "en_zona": 21,
-   "errores": 0
+   "leidos": 0,
+   "en_zona": 0,
+   "errores": 1
   },
   {
    "fuente": "EGEAA Inmobiliaria",
@@ -116,8 +116,8 @@
   {
    "fuente": "Brega Inmobiliaria",
    "tipo": "todos",
-   "leidos": 126,
-   "en_zona": 104,
+   "leidos": 127,
+   "en_zona": 105,
    "errores": 0
   },
   {
@@ -137,8 +137,8 @@
   {
    "fuente": "SW Gestión Inmobiliaria",
    "tipo": "todos",
-   "leidos": 120,
-   "en_zona": 97,
+   "leidos": 122,
+   "en_zona": 99,
    "errores": 0
   },
   {
@@ -207,8 +207,8 @@
   {
    "fuente": "Bernini Inmobiliaria",
    "tipo": "todos",
-   "leidos": 0,
-   "en_zona": 0,
+   "leidos": 3,
+   "en_zona": 3,
    "errores": 0
   },
   {
@@ -220,6 +220,29 @@
   }
  ],
  "avisos": [
+  {
+   "id": "f9220d48846d",
+   "url": "https://www.bregainmobiliaria.ar/p/14997541-Casa-en-Venta-en-Barrio-Independencia-Comisario-Kaiser-755",
+   "fuente": "Brega Inmobiliaria",
+   "tipo": "casa",
+   "subtipo": "casa",
+   "titulo": "Casa en Venta en Barrio Independencia, Rafaela",
+   "ubicacion": "Barrio Independencia, Rafaela",
+   "departamento": "Castellanos",
+   "precio": 145000,
+   "moneda": "USD",
+   "hectareas": null,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 145000,
+     "moneda": "USD"
+    }
+   ]
+  },
   {
    "id": "f7d451567668",
    "url": "https://lorenzettipropiedades.com/propiedad/santos-dumont-esquina-abdala-b-antartida-argentina/",
@@ -239,6 +262,29 @@
     {
      "fecha": "2026-12-16",
      "precio": 27000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "f1d10101c5a6",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-4173356672-campo-en-venta-en-rafaela-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo En Venta En Rafaela",
+   "ubicacion": "Ruta Provincial 70 70, Nuevo Torino, Las Colonias, Santa Fe",
+   "departamento": "Castellanos",
+   "precio": 85000,
+   "moneda": "USD",
+   "hectareas": null,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 85000,
      "moneda": "USD"
     }
    ]
@@ -290,6 +336,29 @@
    ]
   },
   {
+   "id": "ef72075c9d8e",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-3962719920-49-ha-campo-maria-luisa-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "49 Ha Campo María Luisa",
+   "ubicacion": "Maria Luisa 49 Has Agrícolas, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 11500,
+   "moneda": "USD",
+   "hectareas": 49.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 11500,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
    "id": "eb729caa23b5",
    "url": "https://lorenzettipropiedades.com/propiedad/ayacucho-626-b-9-de-julio/",
    "fuente": "Lorenzetti Propiedades",
@@ -313,6 +382,75 @@
    ]
   },
   {
+   "id": "e82db2d8f107",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-4318780836-campo-zona-sur-esperanza-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo Zona Sur Esperanza",
+   "ubicacion": "27 De Febrero Y 1° Mayo, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 32000,
+   "moneda": "USD",
+   "hectareas": null,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 32000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "e7a23cb84fed",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-2100009693-campo-en-providencia-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo En Providencia",
+   "ubicacion": "Providencia, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 260000,
+   "moneda": "USD",
+   "hectareas": 124.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 260000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "da62f03b60c5",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-1870226135-16-ha-agricolas-esperanza-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "16 Ha. Agrícolas Esperanza",
+   "ubicacion": "A 200 De RP 70 Zona Peaje Al Este De Esperanza, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 240000,
+   "moneda": "USD",
+   "hectareas": 16.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 240000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
    "id": "d78d7719927c",
    "url": "https://lorenzettipropiedades.com/propiedad/crucero-general-belgrano-595-b-pizzurno/",
    "fuente": "Lorenzetti Propiedades",
@@ -331,6 +469,29 @@
     {
      "fecha": "2026-12-16",
      "precio": 70000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "d20ebbbdccb9",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-3645645544-105-has-ganaderas-col-nueva-las-colonias-santa-fe-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "105 Has Ganaderas Col. Nueva- Las Colonias-santa Fé",
+   "ubicacion": "Colonia Nueva, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 3000,
+   "moneda": "USD",
+   "hectareas": 105.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 3000,
      "moneda": "USD"
     }
    ]
@@ -451,6 +612,75 @@
    ]
   },
   {
+   "id": "bc9c22b7723b",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-3171236448-105-has-ganaderas-col-nueva-las-colonias-santa-fe-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "105 Has Ganaderas Col. Nueva- Las Colonias-santa Fé",
+   "ubicacion": "Colonia Nueva, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 3000,
+   "moneda": "USD",
+   "hectareas": 105.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 3000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "bc5a625804ef",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-2271798279-campo-en-esperanza-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo En Esperanza",
+   "ubicacion": "Soler Y Jacob- 22 Has Agrícolas- Esperanza, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 12000,
+   "moneda": "USD",
+   "hectareas": 22.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 12000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "bbb9512cd8dc",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-2100009671-campo-en-providencia-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo En Providencia",
+   "ubicacion": "Providencia, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 260000,
+   "moneda": "USD",
+   "hectareas": 124.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 260000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
    "id": "bb8139ce1e5f",
    "url": "https://www.inmobiliariaboidi.com/p/14988300-Casa-en-Venta-en-Barrio-9-de-Julio-Almafuerte-315",
    "fuente": "Boidi Servicios Inmobiliarios",
@@ -469,6 +699,29 @@
     {
      "fecha": "2026-12-16",
      "precio": 95000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "ba8ecf68974f",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-3645847660-105-has-ganaderas-col-nueva-las-colonias-santa-fe-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "105 Has Ganaderas Col. Nueva- Las Colonias-santa Fé",
+   "ubicacion": "Colonia Nueva, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 3000,
+   "moneda": "USD",
+   "hectareas": 105.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 3000,
      "moneda": "USD"
     }
    ]
@@ -566,6 +819,52 @@
    ]
   },
   {
+   "id": "9f4e33d9b3c0",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-4318723880-campo-en-providencia-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo En Providencia",
+   "ubicacion": "Providencia, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 260000,
+   "moneda": "USD",
+   "hectareas": 124.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 260000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "9dfe1345f39a",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-1814655685-venta-campo-mixto-630-hectareas-prov-de-santa-fe-colonia-belgrano-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Venta Campo Mixto 630 Hectáreas Prov. De Santa Fe Colonia Belgrano",
+   "ubicacion": "Santa Clara De Buena Vista, Santa Clara De Buena Vista, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 3000000,
+   "moneda": "USD",
+   "hectareas": 630.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 3000000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
    "id": "9dbe5655f0a9",
    "url": "https://lorenzettipropiedades.com/propiedad/constitucion-esquina-actis/",
    "fuente": "Lorenzetti Propiedades",
@@ -612,6 +911,75 @@
    ]
   },
   {
+   "id": "96147db59461",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-2100009553-campo-en-providencia-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo En Providencia",
+   "ubicacion": "Providencia 34 Has Agricolas, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 13000,
+   "moneda": "USD",
+   "hectareas": 34.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 13000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "91e1be09b1b2",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-1927001877-49-ha-campo-maria-luisa-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "49 Ha Campo María Luisa",
+   "ubicacion": "Maria Luisa 49 Has Agrícolas, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 11500,
+   "moneda": "USD",
+   "hectareas": 49.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 11500,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "90e52d8a2c2c",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-3549640110-16-ha-agricolas-esperanza-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "16 Ha. Agrícolas Esperanza",
+   "ubicacion": "A 200 De RP 70 Zona Peaje Al Este De Esperanza, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 240000,
+   "moneda": "USD",
+   "hectareas": 16.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 240000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
    "id": "8fd506f77298",
    "url": "https://www.gaggiotti.com.ar/propiedad/compra-venta/8005812/",
    "fuente": "Gaggiotti Inmobiliaria",
@@ -635,6 +1003,29 @@
    ]
   },
   {
+   "id": "8e51d22ac6c8",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-2027882817-105-has-ganaderas-col-nueva-las-colonias-santa-fe-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "105 Has Ganaderas Col. Nueva- Las Colonias-santa Fé",
+   "ubicacion": "Colonia Nueva, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 3000,
+   "moneda": "USD",
+   "hectareas": 105.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 3000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
    "id": "88511d93c984",
    "url": "https://lorenzettipropiedades.com/propiedad/av-brasil-545-b-villa-dominga/",
    "fuente": "Lorenzetti Propiedades",
@@ -653,6 +1044,52 @@
     {
      "fecha": "2026-12-16",
      "precio": 47000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "83cdfdb0ef6a",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-1730711829-campo-ganadero-sa-pereira-santa-fe-1022-ha-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo Ganadero. Sa Pereira, Santa Fe. 1.022 Ha.",
+   "ubicacion": "Sa Pereira, Sa Pereyra, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 1200,
+   "moneda": "USD",
+   "hectareas": 1022.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 1200,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "83945e3fae87",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-4326568228-tambo-en-pilar-santa-fe-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Tambo En Pilar, Santa Fe",
+   "ubicacion": "74 HAS En Pilar, Santa Fe, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 280000,
+   "moneda": "USD",
+   "hectareas": 74.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 280000,
      "moneda": "USD"
     }
    ]
@@ -704,6 +1141,52 @@
    ]
   },
   {
+   "id": "708f90c44011",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-3963424602-campo-zona-sur-esperanza-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo Zona Sur Esperanza",
+   "ubicacion": "27 De Febrero Y 1° Mayo, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 32000,
+   "moneda": "USD",
+   "hectareas": null,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 32000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "6c9f16864090",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-4229643826-campo-ganadero-en-venta-en-pilar-santa-fe-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo Ganadero En Venta En Pilar, Santa Fe",
+   "ubicacion": "Pilar- 130 Has Ganadero, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 455000,
+   "moneda": "USD",
+   "hectareas": 130.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 455000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
    "id": "6a1ceb1cf1cc",
    "url": "https://lorenzettipropiedades.com/propiedad/juana-azurduy-403-b-el-bosque/",
    "fuente": "Lorenzetti Propiedades",
@@ -745,6 +1228,98 @@
     {
      "fecha": "2026-12-16",
      "precio": 90000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "6652c22fd75c",
+   "url": "https://www.bmasbinmobiliaria.com.ar/propiedades/ver/local-en-venta-jaime-ferre-esq-tucuman",
+   "fuente": "B+B Inmobiliaria",
+   "tipo": "casa",
+   "subtipo": "local",
+   "titulo": "local • venta Jaime Ferré esq. Tucumán",
+   "ubicacion": "Rafaela",
+   "departamento": "Castellanos",
+   "precio": null,
+   "moneda": "ARS",
+   "hectareas": null,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": null,
+     "moneda": "ARS"
+    }
+   ]
+  },
+  {
+   "id": "65be79b682e8",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-2206370981-campo-en-humboldt-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo En Humboldt",
+   "ubicacion": "Hermosa Chacra USD 60.000, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 60000,
+   "moneda": "USD",
+   "hectareas": 1.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 60000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "62f9897acee3",
+   "url": "https://www.inmobiliariaboidi.com/p/14997550-PH-en-Venta-en-Barrio-9-de-Julio-Jose-Hernandez-462",
+   "fuente": "Boidi Servicios Inmobiliarios",
+   "tipo": "casa",
+   "subtipo": "departamento",
+   "titulo": "PH en Venta en Barrio 9 de Julio, Rafaela",
+   "ubicacion": "Barrio 9 de Julio, Rafaela",
+   "departamento": "Castellanos",
+   "precio": 38000,
+   "moneda": "USD",
+   "hectareas": null,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 38000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "6211d731a147",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-4304095764-campo-mixto-de-9449-hectareas-en-venta-o-alquiler-pilar-santa-fe-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo Mixto De 94,49 Hectáreas En Venta O Alquiler - Pilar, Santa Fe",
+   "ubicacion": "Pilar, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 519700,
+   "moneda": "USD",
+   "hectareas": 94.49,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 519700,
      "moneda": "USD"
     }
    ]
@@ -819,6 +1394,121 @@
    ]
   },
   {
+   "id": "52a014276189",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-3561601170-campo-zona-sur-esperanza-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo Zona Sur Esperanza",
+   "ubicacion": "27 De Febrero Y 1° Mayo, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 32000,
+   "moneda": "USD",
+   "hectareas": null,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 32000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "5135b2f2c6a7",
+   "url": "https://www.bmasbinmobiliaria.com.ar/propiedades/ver/departamento-en-venta-triunvirato-946-piso-1",
+   "fuente": "B+B Inmobiliaria",
+   "tipo": "casa",
+   "subtipo": "departamento",
+   "titulo": "departamento • venta Triunvirato 946 Piso 1",
+   "ubicacion": "Rafaela",
+   "departamento": "Castellanos",
+   "precio": null,
+   "moneda": "ARS",
+   "hectareas": null,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": null,
+     "moneda": "ARS"
+    }
+   ]
+  },
+  {
+   "id": "4eed8db7eb85",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-2385648781-campo-en-providencia-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo En Providencia",
+   "ubicacion": "Providencia 34 Has Agricolas, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 13000,
+   "moneda": "USD",
+   "hectareas": 34.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 13000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "4dc63dc29c88",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-4214510928-campo-mixto-170has-en-sa-pereira-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo Mixto, 170has En Sa Pereira",
+   "ubicacion": "Sa Pereira, Santa Fe 9jg3+2wh, Sa Pereyra, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 8000,
+   "moneda": "USD",
+   "hectareas": 170.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 8000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "3dc6eb5aa8ca",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-3472147138-campo-en-san-jeronimo-del-sauce-mixto-alquilado-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo En San Jeronimo Del Sauce, Mixto, Alquilado,",
+   "ubicacion": "San Jerónimo Del Sauces, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 3975000,
+   "moneda": "USD",
+   "hectareas": 530.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 3975000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
    "id": "3d868ba4cd4b",
    "url": "https://lorenzettipropiedades.com/propiedad/francia-106-b-sarmiento/",
    "fuente": "Lorenzetti Propiedades",
@@ -837,6 +1527,98 @@
     {
      "fecha": "2026-12-16",
      "precio": 57000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "387bae99931a",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-4162346658-7-hectareas-en-san-agustin-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "7 Hectáreas En San Agustín",
+   "ubicacion": "Calle Desconocida S/N, San Agustín, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 600000,
+   "moneda": "USD",
+   "hectareas": 7.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 600000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "3863a0d94693",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-2847758598-campo-en-esperanza-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo En Esperanza",
+   "ubicacion": "Zona Rural Oeste- 50 Has, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 14000,
+   "moneda": "USD",
+   "hectareas": null,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 14000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "344af37479d7",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-1740650007-venta-campo-agricola-sa-pereyra-santa-fe-115-ha-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Venta Campo Agrícola. Sa Pereyra, Santa Fe. 115 Ha.",
+   "ubicacion": "Sa Pereira, Sa Pereyra, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 690000,
+   "moneda": "USD",
+   "hectareas": 115.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 690000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "33b901269b8b",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-2206370997-campo-en-humboldt-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo En Humboldt",
+   "ubicacion": "Hermosa Chacra USD 60.000, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 60000,
+   "moneda": "USD",
+   "hectareas": 1.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 60000,
      "moneda": "USD"
     }
    ]
@@ -865,6 +1647,52 @@
    ]
   },
   {
+   "id": "2b4a45d571dc",
+   "url": "https://www.swgestioninmobiliaria.com.ar/p/14999434-Departamento-en-Venta-en-Barrio-Pablo-Pizzurno-San-Lorenzo--al-1400",
+   "fuente": "SW Gestión Inmobiliaria",
+   "tipo": "casa",
+   "subtipo": "departamento",
+   "titulo": "Departamento en Venta en Barrio Pablo Pizzurno, Rafaela",
+   "ubicacion": "Barrio Pablo Pizzurno, Rafaela",
+   "departamento": "Castellanos",
+   "precio": 39000,
+   "moneda": "USD",
+   "hectareas": null,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 39000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "2985d64ec446",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-3620307472-campo-de-179has-en-sa-pereyra-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo De 179has En Sa Pereyra",
+   "ubicacion": "Sa Pereyra, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 1611000,
+   "moneda": "USD",
+   "hectareas": 179.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 1611000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
    "id": "287d9c4be286",
    "url": "https://lorenzettipropiedades.com/propiedad/san-lorenzo-1061-b-pizzurno/",
    "fuente": "Lorenzetti Propiedades",
@@ -888,6 +1716,29 @@
    ]
   },
   {
+   "id": "2422f17961cf",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-2345129653-campo-en-esperanza-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo En Esperanza",
+   "ubicacion": "S/ruta 70- 28.5 Has, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 11500,
+   "moneda": "USD",
+   "hectareas": 28.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 11500,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
    "id": "1d4291253bd5",
    "url": "https://lorenzettipropiedades.com/propiedad/garibaldi-773-b-central-cordoba/",
    "fuente": "Lorenzetti Propiedades",
@@ -899,6 +1750,29 @@
    "precio": 75000,
    "moneda": "USD",
    "hectareas": null,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 75000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "1cbf69709b47",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-3633252056-campo-en-pujato-norte-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo En Pujato Norte",
+   "ubicacion": "Pujato Norte, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 75000,
+   "moneda": "USD",
+   "hectareas": 1.0,
    "primera_vez": "2026-12-16",
    "ultima_vez": "2026-12-16",
    "activo": true,
@@ -929,6 +1803,52 @@
     {
      "fecha": "2026-12-16",
      "precio": 25000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "16c92c310a8a",
+   "url": "https://www.swgestioninmobiliaria.com.ar/p/14999263-PH-en-Venta-en-Barrio-La-Cañada-Aaron-Castellanos--al-1500",
+   "fuente": "SW Gestión Inmobiliaria",
+   "tipo": "casa",
+   "subtipo": "departamento",
+   "titulo": "PH en Venta en Barrio La Cañada, Rafaela",
+   "ubicacion": "Barrio La Cañada, Rafaela",
+   "departamento": "Castellanos",
+   "precio": 78000,
+   "moneda": "USD",
+   "hectareas": null,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 78000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "153b48e0cb88",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-4125339650-campo-en-vanta-de-198-hectareas-en-sa-pereyra-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo En Vanta De 198 Hectáreas En Sa Pereyra",
+   "ubicacion": "Sa Pereira, Sa Pereyra, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 7070,
+   "moneda": "USD",
+   "hectareas": 198.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 7070,
      "moneda": "USD"
     }
    ]
@@ -975,6 +1895,29 @@
     {
      "fecha": "2026-12-16",
      "precio": 180000,
+     "moneda": "USD"
+    }
+   ]
+  },
+  {
+   "id": "026d5109bdbf",
+   "url": "https://inmueble.mercadolibre.com.ar/MLA-2067369211-campo-en-providencia-_JM",
+   "fuente": "Mercado Libre",
+   "tipo": "campo",
+   "subtipo": null,
+   "titulo": "Campo En Providencia",
+   "ubicacion": "Providencia 34 Has Agricolas, Las Colonias, Santa Fe",
+   "departamento": "Las Colonias",
+   "precio": 13000,
+   "moneda": "USD",
+   "hectareas": 34.0,
+   "primera_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "activo": true,
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "precio": 13000,
      "moneda": "USD"
     }
    ]
@@ -22721,7 +23664,7 @@
    "titulo": "Casa en Venta en Barrio 9 de Julio, Rafaela",
    "ubicacion": "Barrio 9 de Julio, Rafaela",
    "departamento": "Castellanos",
-   "precio": 82000,
+   "precio": 70000,
    "moneda": "USD",
    "hectareas": null,
    "primera_vez": "2026-11-11",
@@ -22742,10 +23685,15 @@
      "fecha": "2026-12-11",
      "precio": 82000,
      "moneda": "USD"
+    },
+    {
+     "fecha": "2026-12-16",
+     "precio": 70000,
+     "moneda": "USD"
     }
    ],
    "subtipo": "casa",
-   "precio_anterior": 1111
+   "precio_anterior": 82000
   },
   {
    "id": "7926908d09dc",
@@ -35355,7 +36303,7 @@
    "moneda": "USD",
    "hectareas": null,
    "primera_vez": "2026-11-11",
-   "ultima_vez": "2026-12-12",
+   "ultima_vez": "2026-12-16",
    "activo": true,
    "historial": [
     {
@@ -35706,7 +36654,7 @@
    "moneda": "USD",
    "hectareas": null,
    "primera_vez": "2026-11-11",
-   "ultima_vez": "2026-12-12",
+   "ultima_vez": "2026-12-16",
    "activo": true,
    "historial": [
     {
@@ -36891,7 +37839,7 @@
    "moneda": "USD",
    "hectareas": null,
    "primera_vez": "2026-11-11",
-   "ultima_vez": "2026-12-12",
+   "ultima_vez": "2026-12-16",
    "activo": true,
    "historial": [
     {
